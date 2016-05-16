@@ -1,0 +1,1 @@
+The first player is controlled by W,S,A,D keys . He jumps with space bar , and in his jump he can shoot the ball , by pressing R. As you press and hold R you control the power of the shoot .
