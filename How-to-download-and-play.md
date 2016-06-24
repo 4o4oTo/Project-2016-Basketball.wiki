@@ -1,1 +1,1 @@
-To download the game simply clone this repo and to play it - just run the file with .exe extension in the BasketballProject folder.
+To download the game simply clone this repo and to run it - just run the file with .exe extension in the BasketballProject folder.
