@@ -1,1 +1,1 @@
-That is the first project of the young developers Petar Petrov and Ivan-Asen Ovedenksi . The game did not came up to be waht they wanted , but it is good for the first game they have ever made .
+That is the first project of the young developers Petar Petrov and Ivan-Asen Ovedenski . The game did not turn out to be what they had expected , but it is relatively good for the first game they have ever made .
